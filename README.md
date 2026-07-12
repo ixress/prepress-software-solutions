@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Next-Generation All-in-One Imposition & Step-and-Repeat Software</strong>
+  <strong>Next-Generation Prepress Suite (All-in-One Imposition & Step-and-Repeat Software)</strong>
 </p>
 
 <p align="center">
@@ -48,22 +48,22 @@ Choose your operating system below to download the latest stable release of the 
 ### 💻 Windows
 | Format | Architecture | Download Link | Description |
 | :--- | :--- | :--- | :--- |
-| **Setup Installer (.exe)** | 64-bit | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress.-.Prepress.Suite.Setup.26.1.3.exe) | Standard Windows Setup Package |
+| **Setup Installer (.exe)** | 64-bit | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-Prepress-Suite.Setup.26.2.0.exe) | Standard Windows Setup Package |
 
 ### 🍎 macOS
 | Format | Architecture | Download Link | Description |
 | :--- | :--- | :--- | :--- |
-| **App Bundle (.dmg)** | Intel CPU | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress.-.Prepress.Suite-26.1.3.dmg) | Native macOS Package |
-| **App Bundle (-arm64.dmg)** | Apple Silicon | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress.-.Prepress.Suite-26.1.3-arm64.dmg) | Native macOS Package |
+| **App Bundle (.dmg)** | Intel CPU | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-Prepress-Suite-26.2.0.dmg) | Native macOS Package |
+| **App Bundle (-arm64.dmg)** | Apple Silicon | [📥 Download Installer](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-Prepress-Suite-26.2.0-arm64.dmg) | Native macOS Package |
 
 ### 🐧 Linux
 | Format | Distribution | Download Link | Description |
 | :--- | :--- | :--- | :--- |
-| **Debian Package (.deb)** | Ubuntu, Debian, Linux Mint | [📥 Download .deb](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software_26.1.3_amd64.deb) | Standard Debian-based package |
-| **Snap Package (.snap)** | CachyOS, Arch Linux, Manjaro | [📥 Download .snap](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software_26.1.3_amd64.snap) | Arch-compatible optimized package |
-| **RPM Package (.rpm)** | Rocky Linux, AlmaLinux, Fedora | [📥 Download .rpm](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-26.1.3.x86_64.rpm) | RHEL-compatible package |
-| **Pacman Package (.pacman)** | CachyOS, Arch Linux, Manjaro | [📥 Download .pacman](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-26.1.3.pacman) | Arch-compatible optimized package |
-| **Flat Package (.AppImage)** | CachyOS, Arch Linux, Manjaro | [📥 Download .AppImage](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress.-.Prepress.Suite-26.1.3.AppImage) | Arch-compatible optimized package |
+| **Debian Package (.deb)** | Ubuntu, Debian, Linux Mint | [📥 Download .deb](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-prepress-suite_26.2.0_amd64.deb) | Standard Debian-based package |
+| **Snap Package (.snap)** | CachyOS, Arch Linux, Manjaro | [📥 Download .snap](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-prepress-suite_26.2.0_amd64.snap) | Arch-compatible optimized package |
+| **RPM Package (.rpm)** | Rocky Linux, AlmaLinux, Fedora | [📥 Download .rpm](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-prepress-suite-26.2.0.x86_64.rpm) | RHEL-compatible package |
+| **Pacman Package (.pacman)** | CachyOS, Arch Linux, Manjaro | [📥 Download .pacman](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-prepress-suite-26.2.0.pacman) | Arch-compatible optimized package |
+| **Flat Package (.AppImage)** | CachyOS, Arch Linux, Manjaro | [📥 Download .AppImage](https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-Prepress-Suite-26.2.0.AppImage) | Arch-compatible optimized package |
 
 ---
 
@@ -82,6 +82,7 @@ Choose your operating system below to download the latest stable release of the 
 iXress Prepress Software Suite is commercial software offering flexible licensing models including **Free License** features. For enterprise licensing, features request, or custom integration services:
 
 *   🌐 **Official Website:** [https://ixress.com](https://ixress.com)
+*   🌐 **Change Logs:** [https://ozsahiner.com/ixress/changelog.html](https://ozsahiner.com/ixress/changelog.html)
 *   📧 **Contact Email:** [info@ozsahiner.com](mailto:info@ozsahiner.com)
 *   🏢 **Developer Company:** iXress Software Solutions
 
