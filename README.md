@@ -1,10 +1,6 @@
 # iXress Prepress Software Suite
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-box-3D.png" alt="iXress 3D Box" width="250" height="250">
-</p>
-
-<p align="center">
   <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-software-suite-wide-logo.png" alt="iXress Logo" width="150" height="150">
 </p>
 
@@ -33,6 +29,10 @@ For all prepress sectors including Offset, Flexo, Letterpress, Gravure (Intaglio
 *   Free-for-life option available!
 
 ---
+
+<p align="center">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-box-3D.png" alt="iXress 3D Box" width="768" height="768">
+</p>
 
 ## 🚀 Key Features
 
