@@ -1,7 +1,7 @@
 # iXress Prepress Software Suite
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-software-suite-wide-logo.png" alt="iXress Logo" width="150" height="150">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-emblem.png" alt="iXress Logo" width="150" height="150">
 </p>
 
 <p align="center">
