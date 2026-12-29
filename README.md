@@ -32,7 +32,7 @@ Built on **40 years of printing industry experience** and **25 years of software
 ---
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/iXress-box-3D.png" alt="iXress 3D Box" width="768" height="768">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-box-threed.jpg" alt="iXress 3D Box" width="768" height="768">
 </p>
 
 ## 🧩 Product Family
