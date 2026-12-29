@@ -142,21 +142,21 @@ For pricing, trials, enterprise agreements, technical support, or PDF diagnostic
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-01.png" width="48%" alt="iXress Screenshot 1">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/plate-dots.png" width="48%" alt="iXress Screenshot 1">
   &nbsp;
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-02.png" width="48%" alt="iXress Screenshot 2">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/plates.png" width="48%" alt="iXress Screenshot 2">
 </p>
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-03.png" width="48%" alt="iXress Screenshot 3">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/fold-3d.png" width="48%" alt="iXress Screenshot 3">
   &nbsp;
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-04.png" width="48%" alt="iXress Screenshot 4">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/die-tools.png" width="48%" alt="iXress Screenshot 4">
 </p>
 
 <p align="center">
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-05.png" width="48%" alt="iXress Screenshot 5">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/step-and-repeat.png" width="48%" alt="iXress Screenshot 5">
   &nbsp;
-  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/ixress-layout-automation-software-06.png" width="48%" alt="iXress Screenshot 6">
+  <img src="https://github.com/ixress/prepress-software-solutions/releases/download/Prepress/portal-chat-translate.png" width="48%" alt="iXress Screenshot 6">
 </p>
 
 ---
